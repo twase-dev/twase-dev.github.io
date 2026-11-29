@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /investor/
 
 Sitemap: https://twase-dev.github.io/sitemap.xml

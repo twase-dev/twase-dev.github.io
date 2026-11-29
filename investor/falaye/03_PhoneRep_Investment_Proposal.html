@@ -2,11 +2,12 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow, noarchive">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>PhoneRep — Investment Proposal</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,700&family=Noto+Sans:wght@400;700;800&display=swap" rel="stylesheet">
 <style>
 @page { size: A4; margin: 13mm 14mm 12mm; }
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -14,7 +15,7 @@
 html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 body { font-family:'DM Sans', system-ui, sans-serif; font-size:10.5pt; line-height:1.55; color:var(--ink); background:#E7E3DC; }
 .sheet { max-width:182mm; margin:0 auto; background:#fff; }
-h1,h2,h3,.brand-name,.kpi b { font-family:'Syne', sans-serif; }
+h1,h2,h3,.brand-name,.kpi b { font-family:'Syne', 'Noto Sans', sans-serif; }
 .band { background:var(--ink); color:#fff; padding:12mm 12mm 9mm; display:flex; gap:8mm; align-items:flex-start; justify-content:space-between; }
 .brand { display:flex; align-items:center; gap:5mm; }
 .band img { height:13mm; width:auto; display:block; }
@@ -38,7 +39,8 @@ tr:nth-child(even) td { background:#FBFAF7; }
 .total td { font-weight:700; background:var(--warm) !important; border-top:1pt solid var(--ink); }
 .kpi { display:flex; gap:4mm; margin:6mm 0 2mm; }
 .kpi div { flex:1; border-top:2pt solid var(--terra); padding-top:2.5mm; }
-.kpi b { display:block; font-size:15pt; line-height:1.1; letter-spacing:-.01em; }
+.kpi b .cur { font-style:normal; padding-right:.07em; }
+.kpi b { display:block; font-size:15pt; line-height:1.1; letter-spacing:0; }
 .kpi span { display:block; font-size:6.8pt; letter-spacing:.13em; text-transform:uppercase; color:var(--mid); margin-top:1.5mm; line-height:1.5; }
 .note { background:var(--warm); padding:4mm 5mm; border-left:2pt solid var(--terra); font-size:8.7pt; margin:3mm 0 4mm; break-inside:avoid; }
 .small { font-size:7.9pt; color:var(--mid); line-height:1.5; }
@@ -62,7 +64,7 @@ tr { break-inside: avoid; }
         <div class="brand-sub">Studio · Lagos</div>
       </div>
     </div>
-    <div class="doc-label">PhoneRep<br>Investment proposal<br>03 of 07</div>
+    <div class="doc-label">      Prepared for Dr. Falaye<br>PhoneRep · Investment proposal<br>03 of 07 · 27 Nov 2026</div>
   </div>
 
   <div class="body">
@@ -73,9 +75,9 @@ tr { break-inside: avoid; }
 
     <div class="kpi">
       <div><b>15%</b><span>Commission on each<br>completed repair</span></div>
-      <div><b>₦3,000</b><span>Platform contribution<br>on a ₦20,000 repair</span></div>
+      <div><b><em class="cur">₦</em>3,000</b><span>Platform contribution<br>on a ₦20,000 repair</span></div>
       <div><b>~467</b><span>Repairs a month<br>to break even</span></div>
-      <div><b>₦12m</b><span>Pre-seed for 16.7%<br>₦60m pre-money</span></div>
+      <div><b><em class="cur">₦</em>12m</b><span>Pre-seed for 16.7%<br>₦60m pre-money</span></div>
     </div>
 
     <h2>The problem</h2>
@@ -92,6 +94,45 @@ tr { break-inside: avoid; }
       <li><strong>A track record that travels.</strong> Ratings and completed-job counts belong to the technician, not to a shop front — which is the incentive that keeps quality up.</li>
       <li><strong>A deliberate disclaimer.</strong> PhoneRep is an aggregator. It mediates and it guarantees process, not the physical device forever. That distinction is written into the terms before the first repair.</li>
     </ul>
+
+    <h2>The repair chain</h2>
+    <p>You asked for a standard chain of repair, so that competence and integrity are demonstrated rather than assumed. This is it. Every step leaves a record, every step has one owner, and <strong>a job is not paid out until every step is closed</strong> — the chain is the payment condition, not a guideline.</p>
+    <table>
+      <thead><tr><th style="width:26%">Step</th><th style="width:44%">What happens</th><th>The record it leaves</th></tr></thead><tbody>
+      <tr><td><strong>1 · Intake</strong></td><td>The customer describes the device and the fault; IMEI or serial is logged; condition is photographed; a consent and data-handling form is signed.</td><td>Intake sheet, timestamped photographs, signed consent.</td></tr>
+      <tr><td><strong>2 · Diagnosis and quote</strong></td><td>Fault confirmed, parts tier named (original, service pack or aftermarket), price fixed in writing before work starts.</td><td>Written quote with the parts tier visible to the customer.</td></tr>
+      <tr><td><strong>3 · Match</strong></td><td>The customer accepts a quote; the job is assigned by skill, rating and proximity, not by who is available first.</td><td>Assignment log with the technician's ID and rating at the time.</td></tr>
+      <tr><td><strong>4 · Handover</strong></td><td>The device moves to the technician's bench or a partner shop under a signed handover — never informally.</td><td>Handover note naming both parties and the device.</td></tr>
+      <tr><td><strong>5 · Repair</strong></td><td>Work is done with photographs at open and at close; the parts fitted are recorded by serial where they have one.</td><td>Before-and-after photographs, parts record.</td></tr>
+      <tr><td><strong>6 · Quality check</strong></td><td>A second person tests the device against a checklist before it goes back — screen, touch, cameras, charging, calls, sensors.</td><td>Signed QC checklist.</td></tr>
+      <tr><td><strong>7 · Return and release</strong></td><td>The customer inspects and confirms; escrow releases to the technician. A dispute stops the release and starts mediation.</td><td>Confirmation and release timestamp.</td></tr>
+      <tr><td><strong>8 · Warranty</strong></td><td>Thirty days on the repair, funded from a reserve inside the 15% take rate. A repeat failure is repaired at the platform's cost and counted against the technician.</td><td>Warranty card and a claim record.</td></tr>
+    </tbody></table>
+    <p class="small">Two technicians are removed for upheld disputes, not one — but a single case of a device leaving the chain without a handover note ends that technician's account immediately. The rule that matters is the boring one: no record, no payment.</p>
+
+    <h2>Privacy and identity</h2>
+    <p>Your other question was the one most marketplaces answer badly: what happens to a customer's information when the phone leaves their hand. Two protections, kept separate.</p>
+    <div style="display:flex; gap:8mm">
+      <div style="flex:1">
+        <h3>Privacy of the device and its data</h3>
+        <ul>
+          <li>Written consent at intake, in plain language, naming what the technician may and may not do.</li>
+          <li>No access to the customer's data as part of any repair. A repair that requires a reset is done with the customer present or after a witnessed backup.</li>
+          <li>Repairs at a partner bench are recorded, and the recording is available to the customer on request.</li>
+          <li>No device leaves the chain without a signed handover naming the person holding it.</li>
+          <li>Data-handling and confidentiality clauses in the technician agreement, with removal as the penalty.</li>
+        </ul>
+      </div>
+      <div style="flex:1">
+        <h3>Identity — both sides</h3>
+        <ul>
+          <li><strong>Technician:</strong> government ID and NIN check, a guarantor, address verification, and a bank account in the same legal name as the ID.</li>
+          <li><strong>Technician:</strong> signed service-level agreement with cancellation penalties, and a public profile tied to the verified identity.</li>
+          <li><strong>Customer:</strong> name and phone at booking; photo ID at collection for devices above a stated value.</li>
+          <li><strong>Platform:</strong> identity records held encrypted, access logged, and never used for marketing.</li>
+        </ul>
+      </div>
+    </div>
 
     <h2 style="margin-top:7mm">How the money is made</h2>
     <p>One primary engine, three optional ones later.</p>
@@ -129,7 +170,7 @@ tr { break-inside: avoid; }
       <thead><tr><th style="width:18%">Period</th><th style="width:30%">Milestone</th><th>Detail</th></tr></thead><tbody>
       <tr><td>Dec 2026</td><td>Mobilise</td><td>CAC incorporation, trademark filing for the name and marks, domain and brand kit, waitlist landing page live, engineering advisor appointed.</td></tr>
       <tr><td>Jan 2027</td><td>Build and recruit</td><td>MVP: issue intake, quote comparison, technician profiles, escrow checkout via Paystack or Flutterwave. Twenty to thirty founding technicians through the vetting funnel.</td></tr>
-      <tr><td>Feb 2027</td><td>Closed pilot</td><td>Fifty completed repairs with friends, family and referred customers. Fix what breaks. No public marketing.</td></tr>
+      <tr><td>Feb 2027</td><td>Closed pilot</td><td>Fifty completed repairs with friends, family and referred customers, plus fifty seeded from the waitlist, so the hundredth completed repair — the tranche-two gate — is reached inside the ninety days. Fix what breaks. No public marketing.</td></tr>
       <tr><td>Mar 2027</td><td>Public launch</td><td>Mainland Lagos launch. Target 100 completed repairs in the first month. Publish the guarantee and mediation process.</td></tr>
       <tr><td>Apr–Jun 2027</td><td>Density</td><td>250 repairs a month; add Island coverage; introduce the warranty reserve; first retention measurement.</td></tr>
       <tr><td>Jul–Sep 2027</td><td>Break-even run-rate</td><td>467+ repairs a month; contribution positive before central costs; technician retention above 70%.</td></tr>

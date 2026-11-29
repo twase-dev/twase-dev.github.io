@@ -2,11 +2,12 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow, noarchive">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>WorldWorkHub — Investment Proposal</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,700&family=Noto+Sans:wght@400;700;800&display=swap" rel="stylesheet">
 <style>
 @page { size: A4; margin: 13mm 14mm 12mm; }
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -14,7 +15,7 @@
 html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 body { font-family:'DM Sans', system-ui, sans-serif; font-size:10.5pt; line-height:1.55; color:var(--ink); background:#E7E3DC; }
 .sheet { max-width:182mm; margin:0 auto; background:#fff; }
-h1,h2,h3,.brand-name,.kpi b { font-family:'Syne', sans-serif; }
+h1,h2,h3,.brand-name,.kpi b { font-family:'Syne', 'Noto Sans', sans-serif; }
 .band { background:var(--ink); color:#fff; padding:12mm 12mm 9mm; display:flex; gap:8mm; align-items:flex-start; justify-content:space-between; }
 .brand { display:flex; align-items:center; gap:5mm; }
 .band img { height:13mm; width:auto; display:block; }
@@ -38,7 +39,8 @@ tr:nth-child(even) td { background:#FBFAF7; }
 .total td { font-weight:700; background:var(--warm) !important; border-top:1pt solid var(--ink); }
 .kpi { display:flex; gap:4mm; margin:6mm 0 2mm; }
 .kpi div { flex:1; border-top:2pt solid var(--terra); padding-top:2.5mm; }
-.kpi b { display:block; font-size:15pt; line-height:1.1; letter-spacing:-.01em; }
+.kpi b .cur { font-style:normal; padding-right:.07em; }
+.kpi b { display:block; font-size:15pt; line-height:1.1; letter-spacing:0; }
 .kpi span { display:block; font-size:6.8pt; letter-spacing:.13em; text-transform:uppercase; color:var(--mid); margin-top:1.5mm; line-height:1.5; }
 .note { background:var(--warm); padding:4mm 5mm; border-left:2pt solid var(--terra); font-size:8.7pt; margin:3mm 0 4mm; break-inside:avoid; }
 .small { font-size:7.9pt; color:var(--mid); line-height:1.5; }
@@ -62,7 +64,7 @@ tr { break-inside: avoid; }
         <div class="brand-sub">Studio · Lagos</div>
       </div>
     </div>
-    <div class="doc-label">WorldWorkHub<br>Investment proposal<br>02 of 07</div>
+    <div class="doc-label">      Prepared for Dr. Falaye<br>WorldWorkHub · Investment proposal<br>02 of 07 · 27 Nov 2026</div>
   </div>
 
   <div class="body">
@@ -73,9 +75,9 @@ tr { break-inside: avoid; }
 
     <div class="kpi">
       <div><b>1</b><span>Extension live on the<br>Chrome Web Store</span></div>
-      <div><b>~20,000</b><span>Active job records<br>after a deliberate cleanup</span></div>
-      <div><b>₦30m</b><span>Round size<br>for 20% of the company</span></div>
-      <div><b>₦120m</b><span>Pre-money valuation<br>₦150m post</span></div>
+      <div><b>~20,000</b><span>Job records reported<br>after the v1.1.0 update</span></div>
+      <div><b><em class="cur">₦</em>30m</b><span>Round size<br>for 20% of the company</span></div>
+      <div><b><em class="cur">₦</em>120m</b><span>Pre-money valuation<br>₦150m post</span></div>
     </div>
 
     <h2>The problem</h2>
@@ -95,19 +97,33 @@ tr { break-inside: avoid; }
     <h2 style="margin-top:7mm">Where it actually stands</h2>
     <p>This is the section most proposals soften. I have not.</p>
     <table>
-      <thead><tr><th style="width:20%">Area</th><th style="width:30%">State today</th><th style="width:28%">Evidence</th><th>What is missing</th></tr></thead><tbody>
-      <tr><td><strong>Chrome extension</strong></td><td>Built. A v1.1.0 release candidate is packaged; the store listing is live.</td><td>Public Chrome Web Store listing; packaged builds v1.0.2, v1.0.3 and v1.1.0 in hand.</td><td>The published build predates v1.1.0. The store update waits on the backend API.</td></tr>
+      <thead><tr><th style="width:17%">Area</th><th style="width:26%">State today</th><th style="width:24%">Evidence</th><th style="width:33%">What is missing</th></tr></thead><tbody>
+      <tr><td><strong>Chrome extension</strong></td><td>Built and published as v1.1.0 on 12 November 2026.</td><td>Public Chrome Web Store listing showing version 1.1.0; packaged builds v1.0.2, v1.0.3 and v1.1.0 in hand.</td><td>The published build is ahead of the deployed API. Production still serves the legacy contract — a free-tier limit of four results and no <em>/api/meta/filters</em> — so the v1.1.0 filters and seven-result tier do not work live. A note dated 3 November also records backend data no longer displaying. Redeploying the API is the first task of this round.</td></tr>
       <tr><td><strong>Backend API</strong></td><td>Express and Mongoose running on Render.</td><td>Public endpoint responds; deployment guide and curl checks documented.</td><td>It is serving the legacy build — the old free-tier limit and no <em>/api/meta/filters</em>. The v1.1.0 deploy is the first task of this round.</td></tr>
-      <tr><td><strong>Job database</strong></td><td>About 20,000 active records, cleaned down from roughly 95,000.</td><td>Internal audit, November 2026: duplicates, expired listings and unattributable sources removed.</td><td>An independent verification sample, and a credibility score attached to every listing.</td></tr>
+      <tr><td><strong>Job database</strong></td><td>About 20,000 records in the v1.1.0 build, down from roughly 95,000 at an earlier point. What removed the difference is not established.</td><td>The count comes from the v1.1.0 data work and the extension's own data. Not independently verified.</td><td>A live count from the deployed backend, and a removal log naming what was dropped and why.</td></tr>
       <tr><td><strong>Verified share</strong></td><td><strong>Not yet measured.</strong></td><td>—</td><td>A published method, then a published figure. No volume claims until then.</td></tr>
       <tr><td><strong>Premium payments</strong></td><td>Paystack account set up and pre-activated. Entitlement logic and webhook verification exist in the release candidate.</td><td>Server-authoritative entitlement scaffolding in v1.1.0.</td><td>Live checkout, a price test, and refund/cancellation handling. No revenue has been taken.</td></tr>
       <tr><td><strong>Landing page</strong></td><td>Drafted in several variants.</td><td>worldworkhub.com, .org and .online purchased at Hostinger.</td><td>Deployment, SSL, and the store call to action connected.</td></tr>
-      <tr><td><strong>Installs, activation, retention</strong></td><td><strong>Not yet measured.</strong></td><td>—</td><td>Event instrumentation before any marketing spend. This is milestone one and the reason tranche one exists.</td></tr>
+      <tr><td><strong>Installs, activation, retention</strong></td><td><strong>Not yet measured.</strong> Separately, the store listing reports 6 users and a 4.5/5 average from 2 ratings at 12 November 2026 — a floor, not traction.</td><td>Chrome Web Store listing data, 12 November 2026.</td><td>Event instrumentation for install, activation and retention. Six users is a starting count, not a measurement, and tranche one exists to replace it with one.</td></tr>
       <tr><td><strong>Company verification database</strong></td><td>Designed, not built.</td><td>Planning note, 24 November 2026: company, employer and job-board profiles, with credibility scoring.</td><td>Build, seed and maintenance process.</td></tr>
     </tbody></table>
 
     <div class="note">
-      <strong>Why the number went down, not up.</strong> The database once held roughly 95,000 records. A large share were duplicates, expired postings, or listings whose source could not be named. I removed them. A smaller number I can defend is worth more than a larger number I cannot — especially in a product whose entire promise is that the user can trust what they are looking at. Any investor who prefers the bigger number is buying a marketing claim, not a database.
+      <strong>Why the number went down, not up — and what I can and cannot tell you about it.</strong> The database once held roughly 95,000 records. The build now carries about 20,000. I have not been able to establish from my own logs exactly what removed the difference, and I am not going to present an audit that did not happen. What I can say is what the v1.1.0 work does: it adds a closing date and a last-seen date to every listing and closes anything stale after sixty days, which would remove a large number of expired and duplicate records. Whether that accounts for the whole drop is unverified. The figure here is therefore a reported count, not an independently confirmed one. The first data task of this round is a live count plus a removal log, so that the next version of this page can state it as fact rather than as a report.
+    </div>
+
+    <h2>The four questions you asked</h2>
+    <p>Before the market or the model, you asked four things about WorldWorkHub, and they were the right four. They go here rather than in an appendix.</p>
+    <table>
+      <thead><tr><th style="width:26%">Your question</th><th>My answer, as it stands today</th></tr></thead><tbody>
+      <tr><td><strong>Who are the board of trustees?</strong></td><td>There is no trust and no board of trustees, and I would not create one for this. The vehicle is a private limited company — TD Labs Ltd, incorporated in December 2026 — so the oversight body is a board of directors: three seats, me as managing director, one independent non-executive director named before the first tranche is drawn, and an investor seat from a ₦14m ticket. Quarterly meetings, minutes within seven days.</td></tr>
+      <tr><td><strong>Who are the primary promoters?</strong></td><td>Toluwase Ogunsola, sole promoter at this stage. An investor in this round is a shareholder, not a promoter, and the term sheet says so. Anyone else whose name is lent to the business as a promoter is disclosed by name and role before money is drawn, not after.</td></tr>
+      <tr><td><strong>Who is most likely to pay for premium?</strong></td><td>Not &ldquo;job seekers&rdquo; — that phrase hid the answer last week. The payer is a specific person: mid-career, with a country and a deadline, applying for visa-sponsored roles from Lagos or from the diaspora, and currently losing evenings to tabs and dead listings. They are not paying for search; they are paying to stop wasting a fortnight on an employer who was never going to sponsor anyone. That is a hypothesis, and the document says how it gets tested: fifty named pre-sales at ₦2,500 before the price is fixed. If that list does not fill, the consumer model is wrong and the employer-paid route is next, not a bigger marketing budget.</td></tr>
+      <tr><td><strong>What is the USP? Make it clear.</strong></td><td>One sentence, and it is the same sentence on the store listing, the landing page and the first screen of the extension: <strong>the only job search where visa sponsorship is a first-class filter and the listing is checked against the employer, with every application going to the employer's own page.</strong> The filter is the product; the verification is the moat; sending the user to the employer instead of intermediating is the trust.</td></tr>
+    </tbody></table>
+
+    <div class="note">
+      <strong>What that changes in the plan.</strong> The USP is now a build requirement, not a tagline: sponsorship has to be filterable before it can be claimed, and a listing cannot carry the &ldquo;verified&rdquo; mark until the company profile behind it exists. That is why the verification database is the largest line in the allocation, and it is the honest reason the marketing budget is gated behind it.
     </div>
 
     <h2>Market</h2>
@@ -119,7 +135,6 @@ tr { break-inside: avoid; }
     </ul>
     <p>What I can claim as our own is narrower and more useful: the sponsorship question is the bottleneck for the user, and no mainstream job board treats it as a first-class filter. That is the gap the product occupies.</p>
 
-    <div class="pb"></div>
     <h2>Business model</h2>
     <table>
       <thead><tr><th style="width:22%">Stream</th><th style="width:26%">How it charges</th><th style="width:18%">Status</th><th>Why it is plausible</th></tr></thead><tbody>
@@ -141,7 +156,7 @@ tr { break-inside: avoid; }
     <h2>Roadmap for the funded year</h2>
     <table>
       <thead><tr><th style="width:14%">Phase</th><th style="width:22%">Focus</th><th style="width:34%">Deliverables</th><th>Gate to pass</th></tr></thead><tbody>
-      <tr><td><strong>0–3 months</strong></td><td>Fix the foundation</td><td>Deploy the v1.1.0 API and pass the contract checks; ship the store update; install instrumentation; deploy the landing page on the purchased domains; switch on premium checkout with a small named pre-sale list.</td><td>Tranche two: API live, events recorded, first paying user.</td></tr>
+      <tr><td><strong>0–3 months</strong></td><td>Fix the foundation</td><td>Deploy the v1.1.0 API and pass the contract checks; keep the published listing in step with it; install instrumentation; deploy the landing page on the purchased domains; switch on premium checkout with a small named pre-sale list.</td><td>Tranche two: API live, events recorded, first paying user.</td></tr>
       <tr><td><strong>3–6 months</strong></td><td>Make the data defensible</td><td>Company and employer profiles; credibility scoring on every listing; published verification method; install and uninstall pages; sponsorship disclaimer on every signal.</td><td>Tranche three: verified-listing share published, retention measured.</td></tr>
       <tr><td><strong>6–9 months</strong></td><td>Own the channel</td><td>Progressive web app so acquisition does not depend on one store; email list; Firefox and Edge builds; referral loop.</td><td>Non-Chrome installs above 20% of new users.</td></tr>
       <tr><td><strong>9–12 months</strong></td><td>Widen the model</td><td>Mobile shell; employer and job-board claim-your-profile flow; first sponsored listings; annual pricing.</td><td>₦500,000 monthly recurring revenue or 5,000 installs with retention above 25% at week four.</td></tr>
@@ -204,7 +219,7 @@ tr { break-inside: avoid; }
     </tbody></table>
 
     <div class="note">
-      <strong>The one-sentence version.</strong> WorldWorkHub is past the idea stage but short of proof: the product exists, the channel works, the data needs auditing and nobody has paid yet. ₦30m in three gated tranches buys twelve months to convert that into measured users and revenue — or clear evidence to stop.
+      <strong>The one-sentence version.</strong> WorldWorkHub is past the idea stage but short of proof: the product exists and is listed, the data still needs auditing, and nobody has paid yet. ₦30m in three gated tranches buys twelve months to convert that into measured users and revenue — or clear evidence to stop.
     </div>
 
     <div class="foot">

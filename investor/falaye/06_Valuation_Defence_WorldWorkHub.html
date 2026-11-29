@@ -2,11 +2,12 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow, noarchive">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Valuation Defence — WorldWorkHub at ₦120m Pre-Money</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,700&family=Noto+Sans:wght@400;700;800&display=swap" rel="stylesheet">
 <style>
 @page { size: A4; margin: 13mm 14mm 12mm; }
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -17,7 +18,7 @@
 html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 body { font-family:'DM Sans', system-ui, sans-serif; font-size:10.5pt; line-height:1.55; color:var(--ink); background:#E7E3DC; }
 .sheet { max-width:182mm; margin:0 auto; background:#fff; }
-h1,h2,h3,.display,.tag,.brand-name,.kpi b { font-family:'Syne', sans-serif; }
+h1,h2,h3,.display,.tag,.brand-name,.kpi b { font-family:'Syne', 'Noto Sans', sans-serif; }
 .band { background:var(--ink); color:#fff; padding:12mm 12mm 9mm; display:flex; gap:8mm; align-items:flex-start; justify-content:space-between; }
 .brand { display:flex; align-items:center; gap:5mm; }
 .band img { height:13mm; width:auto; display:block; }
@@ -41,7 +42,8 @@ tr:nth-child(even) td { background:#FBFAF7; }
 .total td { font-weight:700; background:var(--warm) !important; border-top:1pt solid var(--ink); }
 .kpi { display:flex; gap:4mm; margin:6mm 0 2mm; }
 .kpi div { flex:1; border-top:2pt solid var(--terra); padding-top:2.5mm; }
-.kpi b { display:block; font-size:15pt; line-height:1.1; letter-spacing:-.01em; }
+.kpi b .cur { font-style:normal; padding-right:.07em; }
+.kpi b { display:block; font-size:15pt; line-height:1.1; letter-spacing:0; }
 .kpi span { display:block; font-size:6.8pt; letter-spacing:.13em; text-transform:uppercase; color:var(--mid); margin-top:1.5mm; line-height:1.5; }
 .note { background:var(--warm); padding:4mm 5mm; border-left:2pt solid var(--terra); font-size:8.7pt; margin:3mm 0 4mm; break-inside:avoid; }
 .small { font-size:7.9pt; color:var(--mid); line-height:1.5; }
@@ -49,7 +51,7 @@ tr:nth-child(even) td { background:#FBFAF7; }
 .pb { break-before:page; }
 .sec { break-inside:avoid; }
 .mathbox { border:.8pt solid var(--line); padding:4mm 5mm; margin:3mm 0 4mm; background:var(--paper); break-inside:avoid; }
-.mathbox b { font-family:'Syne',sans-serif; }
+.mathbox b { font-family:'Syne','Noto Sans',sans-serif; }
 .q { font-size:10pt; font-style:italic; color:#2B2B2B; border-left:2pt solid var(--gold); padding-left:4mm; margin:4mm 0; }
 @media print { html, body { background:#fff; } .sheet { max-width:none; margin:0; } }
 tr, thead, tbody { break-inside: avoid; }
@@ -69,8 +71,8 @@ thead { display: table-header-group; }
     </div>
     <div class="doc-label">
       Confidential<br>
-      Companion to Document 02<br>
-      27 November 2026
+      Prepared for Dr. Falaye (Uncle Foluso)<br>
+      27 November 2026 · updated 28 November
     </div>
   </div>
 
@@ -78,18 +80,18 @@ thead { display: table-header-group; }
 
     <div class="kicker">Valuation Defence</div>
     <h1>Why ₦120m, and what<br>would prove me wrong.</h1>
-    <p class="lead">The first question a careful investor asks about a pre-revenue product is not &ldquo;what does it do?&rdquo; It is &ldquo;why is it worth that?&rdquo; This page answers with arithmetic and with terms, not with adjectives. Every figure below either comes from Document 02 or is simple multiplication on top of it.</p>
+    <p class="lead">The question you put to me first on Friday was not &ldquo;what does it do?&rdquo; It was &ldquo;why is it worth that?&rdquo; This page answers it the way I should have answered it in the room: with arithmetic and with terms, not with adjectives. Every figure below either comes from Document 02 or is simple multiplication on top of it, so you can check any line of it without me.</p>
 
     <div class="kpi">
-      <div><b>₦30m</b><span>Raise<br>20% of the company</span></div>
-      <div><b>₦120m</b><span>Pre-money<br>valuation</span></div>
-      <div><b>₦150m</b><span>Post-money<br>₦120m + ₦30m</span></div>
+      <div><b><em class="cur">₦</em>30m</b><span>Raise<br>20% of the company</span></div>
+      <div><b><em class="cur">₦</em>120m</b><span>Pre-money<br>valuation</span></div>
+      <div><b><em class="cur">₦</em>150m</b><span>Post-money<br>₦120m + ₦30m</span></div>
       <div><b>5×</b><span>Revenue multiple at the<br>₦120m pre-money</span></div>
     </div>
 
     <h2>The ask, stated plainly</h2>
     <p>WorldWorkHub is offered at a <strong>₦120m pre-money valuation</strong>. ₦30m buys 20% of the company; the post-money value is ₦150m. That is the whole of the number. There is no option pool shuffle, no convertible note, no discount, and no liquidation preference hidden underneath it. A ticket of ₦3.5m buys 2.3%, and every rung up to ₦30m buys a proportionally larger share at the same price. The arithmetic is ₦1,200 per share against 100,000 shares in issue, so a ticket's percentage is its money divided by the ₦150m post-money — which is why the ticket rows add up to the round instead of each pretending to be the only investor.</p>
-    <p>Because the product is pre-revenue, the valuation cannot be defended by a multiple on today&rsquo;s earnings. It has to be defended three other ways: by what has already been built, by what the money is contractually required to produce, and by what happens to the price if it does not.</p>
+    <p>Because the product is pre-revenue, the valuation cannot be defended by a multiple on today&rsquo;s earnings. It has to be defended three other ways: by what has already been built, by what the money is contractually required to produce, and by what happens to the price if it does not. Those are the three tests below, and each one is written so that you can fail it without needing my agreement.</p>
 
     <h2>1 · What the price is made of</h2>
     <p>Four components. Each one can be checked by you, rather than taken on trust.</p>
@@ -99,13 +101,13 @@ thead { display: table-header-group; }
       <tbody>
         <tr>
           <td><strong>Built asset</strong></td>
-          <td>A Manifest V3 Chrome extension at v1.1.0, published on the Chrome Web Store, with a running Express/Mongoose API on Render and a cleaned dataset of roughly 20,000 records after the v1.1.0 de-duplication.</td>
+          <td>A Manifest V3 Chrome extension at v1.1.0, published on the Chrome Web Store, with a running Express/Mongoose API on Render and a dataset of roughly 20,000 records in the v1.1.0 build — down from about 95,000 at an earlier point, with the cause of the drop not yet established and neither count independently verified.</td>
           <td>Install the extension from the store listing. Hit the public API endpoint. Both are live now, not on a slide.</td>
         </tr>
         <tr>
           <td><strong>Distribution already wired</strong></td>
           <td>Store listing, working backend, Paystack account pre-activated, a domain. The path from a stranger to a paying user is built; it has not yet been switched on or measured.</td>
-          <td>Ask me to walk you through the checkout in the meeting. It is a live account, not a mock-up.</td>
+          <td>I can walk you through the checkout whenever you want — it is a live account, not a mock-up.</td>
         </tr>
         <tr>
           <td><strong>Twelve months of runway</strong></td>
@@ -127,8 +129,8 @@ thead { display: table-header-group; }
     <h2>2 · The reverse test — what ₦30m has to produce</h2>
     <p>Turn the valuation around. Two anchors matter, and they give different answers: the <strong>₦120m pre-money</strong> you are being asked to accept, and the <strong>₦150m post-money</strong> your money creates. Both are shown below, because a later round is priced on the post-money and a reader who checks only one will conclude the other is wrong.</p>
 
-    <table>
-      <thead><tr><th style="width:16%">Revenue multiple</th><th class="num" style="width:22%">Annual revenue at the ₦120m pre-money</th><th class="num" style="width:22%">Annual revenue at the ₦150m post-money</th><th>What that looks like</th></tr></thead>
+    <table style="table-layout:fixed">
+      <thead><tr><th style="width:13%">Revenue multiple</th><th class="num" style="width:26%;white-space:normal">Annual revenue at the ₦120m pre-money</th><th class="num" style="width:26%;white-space:normal">Annual revenue at the ₦150m post-money</th><th style="width:35%">What that looks like</th></tr></thead>
       <tbody>
         <tr><td><strong>3×</strong></td><td class="num">₦40.0m</td><td class="num">₦50.0m</td><td>The high end. Needs a paid tier converting well plus sponsored listings.</td></tr>
         <tr><td><strong>5×</strong></td><td class="num">₦24.0m</td><td class="num">₦30.0m</td><td>The middle case this pack is priced against.</td></tr>
