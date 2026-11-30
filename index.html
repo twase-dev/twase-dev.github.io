@@ -389,12 +389,6 @@ section{scroll-margin-top:var(--nav-h)}
   font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:#555;
   background:var(--bg-warm);padding:6px 10px
 }
-.p-card--pending .p-thumb{
-  display:grid;place-items:center;aspect-ratio:3/2;border:1px dashed #C9BFAF;background:
-    repeating-linear-gradient(135deg,#F6F1E8 0 12px,#F1EADF 12px 24px)
-}
-.pending-note{text-align:center;color:#8A7F6E;font-size:12px;letter-spacing:.12em;text-transform:uppercase;line-height:1.9}
-.pending-note b{display:block;font-family:var(--display);font-size:15px;letter-spacing:0;text-transform:none;color:#5B5245}
 .work-foot{margin-top:38px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;color:#666;font-size:.9rem}
 
 /* ══════════════ GALLERY ══════════════ */
@@ -719,19 +713,7 @@ footer{background:#080808;color:rgba(255,255,255,.62);padding:clamp(48px,6vw,74p
   .js .reveal{opacity:1;transform:none}
 }
 
-/* ══════════════ DEPOSIT + STICKY CTA ══════════════ */
-.pkg-pay{display:flex;flex-direction:column;gap:5px;margin-top:14px}
-.pkg-pay a{
-  align-self:flex-start;font-size:11px;font-weight:500;letter-spacing:.1em;
-  text-transform:uppercase;color:var(--terra);padding-bottom:2px;
-  border-bottom:1px solid rgba(196,96,42,.35);
-  transition:color var(--ease),border-color var(--ease)
-}
-.pkg-pay a:hover{color:var(--ink);border-color:var(--ink)}
-.pkg-pay span{font-size:11px;line-height:1.5;color:var(--mid)}
-.package--featured .pkg-pay a{color:var(--gold);border-color:rgba(201,168,76,.45)}
-.package--featured .pkg-pay a:hover{color:#fff;border-color:#fff}
-.package--featured .pkg-pay span{color:rgba(255,255,255,.5)}
+/* ══════════════ STICKY CTA ══════════════ */
 
 .sticky-cta{
   position:fixed;left:0;right:0;bottom:0;z-index:180;display:none;gap:10px;
@@ -1146,24 +1128,6 @@ footer{background:#080808;color:rgba(255,255,255,.62);padding:clamp(48px,6vw,74p
           </span>
         </button>
 
-        <!-- 11 · GREiPR Group -->
-        <div class="p-card p-card--pending reveal">
-          <span class="p-thumb">
-            <span class="pending-note">
-              <b>GREiPR Group</b>
-              Snapshots pending
-            </span>
-          </span>
-          <span class="p-meta">
-            <span class="p-top">
-              <span class="p-sub">Brand · Web · In progress</span>
-            </span>
-            <span class="p-name">GREiPR Group</span>
-            <span class="p-desc">Portfolio entries reserved — add project snapshots to publish this case study.</span>
-            <span class="p-tags"><span>Brand</span><span>Web</span><span>To be supplied</span></span>
-          </span>
-        </div>
-
       </div>
 
       <div class="work-foot">
@@ -1415,7 +1379,6 @@ footer{background:#080808;color:rgba(255,255,255,.62);padding:clamp(48px,6vw,74p
 
       <p class="gal-note">
         Grouped by project, then ordered chronologically inside each discipline.
-        <b>GREiPR Group</b> is reserved and will be added once its snapshots are supplied.
       </p>
     </div>
   </section>
